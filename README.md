@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PathFinder — Discover Opportunities. Develop Skills. Build Your Future.
 
 Full-stack, multilingual, AI-powered student opportunity discovery platform built with **React.js + Vite** and a **Node.js + Express.js REST API** engineered for **Firebase Authentication, Firestore, Cloud Storage, and Cloud Messaging**.
@@ -79,3 +80,6 @@ Copy `backend/.env.example` to `backend/.env` and supply real credentials to swi
 ## Deployment
 - **Backend (Render):** Use `backend/render.yaml` (`node server.js`, health check `/api/health`).
 - **Frontend (Vercel):** Deploy `frontend/` with `VITE_API_BASE_URL=https://your-render-api.onrender.com`.
+=======
+# smartplatform
+>>>>>>> f348b76cb0bf6310428611480d6bd16a6b642467
